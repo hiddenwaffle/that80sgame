@@ -13,8 +13,8 @@ export const VITAL: { hp: number; mp: number; low: number } = { hp: POP_PINK, mp
 
 /**
  * The rest of the look, read as the bars are drawn: how far toward ink each fill goes, how strong its paper dots are,
- * and how far toward the cream a fight card's words go beyond the fill. bars_lab.html changes these and VITAL live. The
- * owner's values from the lab, 2026-10-29: dots 0.35 (from 0.4), words 0.8 (from 0.4), then words 0.9.
+ * and how far toward the cream a fight card's words go beyond the fill. The owner's values, 2026-10-29: dots 0.35
+ * (from 0.4), words 0.8 (from 0.4), then words 0.9.
  */
 export const VITAL_LOOK = { ink: 0.1, dots: 0.35, words: 0.9 };
 

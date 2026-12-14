@@ -1,6 +1,6 @@
 import type { LookId } from './characters.ts';
 
-/** Today's four painted ghost shapes and the giant's own larger one, each with tintable layers (tools/ghost_tint_layers.py). */
+/** Today's four painted ghost shapes and the giant's own larger one, each with tintable layers, made once by a script that is no longer kept. */
 export type GhostShape = 'green' | 'red' | 'orange' | 'cream' | 'giant';
 
 /**

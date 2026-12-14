@@ -608,8 +608,7 @@ export const TRACKS: Record<string, Track> = {
     ],
   },
   // The tank's fight music (2026-10-18): moved up a step from D minor to E minor, Beijing's key, and arranged on the street
-  // fights' band (synth/boss.ts); these rows are its skeleton, which the first draft plays. The Console version it
-  // replaced is kept in archive/boss_console/.
+  // fights' band (synth/boss.ts); these rows are its skeleton, which the first draft plays.
   boss: {
     bpm: 176,
     channels: [

@@ -2,7 +2,7 @@ import { STYLE_KINDS } from './style_names.ts';
 
 /**
  * Which style the game's sound is played in: Console (the owner, 2026-10-13: "console will be the main soundtrack";
- * the Sound style setting and the other styles were retired that day and are kept in archive/sound_styles/). The
+ * the Sound style setting and the other styles were retired that day). The
  * address can lay the first draft's sound over it, for checks and for trying things:
  *
  *   ?sound=draft           every kind the first draft's: effects, music, and voices

@@ -1,9 +1,9 @@
 /**
  * The sound page (`sound_lab.html`, served by the dev server only; the game's build leaves it out). Every effect, music
- * loop, and typing voice in the game's Console style beside the first draft's, each matched in loudness; Lyria's
- * reference clips for each place; and two short scenes that play music and effects together. It began as the page for
- * comparing the sketched styles; those were retired on 2026-10-13 and are kept, with this page as it was then, in
- * archive/sound_styles/. Lyria's clips are read from archive/sound/lyria/ (local, gitignored).
+ * loop, and typing voice in the game's Console style beside the first draft's, each matched in loudness; a column for
+ * Lyria's reference clips, empty since the clips were deleted; and two short scenes that play music and effects together.
+ * It began as the page for comparing the sketched styles, which were retired on 2026-10-13. The Lyria column reads
+ * archive/sound/lyria/ (local, gitignored), which no longer exists.
  */
 import { TRACKS } from '../audio/music.ts';
 import { SR, TARGET, loudness, normalize, type Mix } from '../audio/synth/dsp.ts';
@@ -479,7 +479,7 @@ async function main(): Promise<void> {
   stop.onclick = stopPressed;
   const loop = el('input', { type: 'checkbox', id: 'loop', checked: true });
   app.append(
-    el('header', {}, el('h1', {}, 'Sounds'), el('p', {}, 'The game\'s Console sound beside the first draft\'s, every version matched in loudness, so they differ by how they sound, not how loud. The other sketched styles were retired on 2026-10-13; they are kept in archive/sound_styles/.'), el('div', { cls: 'controls' }, el('label', {}, 'Volume ', vol), stop, el('label', {}, loop, ' loop music'), el('span', { id: 'status', role: 'status' }))),
+    el('header', {}, el('h1', {}, 'Sounds'), el('p', {}, 'The game\'s Console sound beside the first draft\'s, every version matched in loudness, so they differ by how they sound, not how loud. The other sketched styles were retired on 2026-10-13.'), el('div', { cls: 'controls' }, el('label', {}, 'Volume ', vol), stop, el('label', {}, loop, ' loop music'), el('span', { id: 'status', role: 'status' }))),
     effectsSection(),
     musicSection(refList),
     voicesSection(),

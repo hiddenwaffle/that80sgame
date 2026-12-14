@@ -21,8 +21,6 @@ export const POP_PINK = 0xf2267f;
 export const POP_CYAN = 0x22b8e8;
 /** Healing and ally targets. Heal numbers also carry a + sign and a puff. */
 export const HEAL = 0x1b7f3a;
-/** The boss's countdown fuse, with a tick for each second. Pending the owner (roadmap decisions). */
-export const FUSE = 0xe07a1f;
 
 /** The arcade world: a glowing screen set into the page. */
 export const ARCADE_FLOOR = 0x07070d;

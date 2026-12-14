@@ -8,7 +8,7 @@ import type { Song } from './score.ts';
  * heavier"). The tune is 3.5 bars long over a 2-bar bass line, so it lands differently on the chords each time round;
  * each of its four passes over the 14-bar loop changes something: the tune on the gliding lead with brass hits on each
  * chord; the sequencer joins; the tune an octave up with a crash and a heavier kick; half time with the tune on the
- * brass, then a tom fill back to the top. The Console version it replaced is kept in archive/boss_console/.
+ * brass, then a tom fill back to the top.
  */
 
 type Layer = 'lead' | 'bass' | 'harmony' | 'drums';

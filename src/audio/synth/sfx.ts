@@ -7,8 +7,8 @@ import { STING_BEAT, STING_HOLD, STING_STOP, VANISH_S } from '../ronnienomicsTim
 import { CUT_FROM, CUT_LAST, CUT_STEP, CUTS, NINJA_BEAT } from '../ninjaTiming.ts';
 
 /**
- * The effects in the Console style, the game's sound (2026-10-02; the other sketched styles were retired on 2026-10-13
- * and are kept in archive/sound_styles/): an 8-bit home console's pulse waves, the stepped triangle, the noise channel,
+ * The effects in the Console style, the game's sound (2026-10-02; the other sketched styles were retired on 2026-10-13):
+ * an 8-bit home console's pulse waves, the stepped triangle, the noise channel,
  * a second voice echoing. The musical effects (pickups, jingles, the rest, level up, the fight won, game over) play the
  * draft's own notes, some with a harmony or a bass under them.
  */

@@ -6,7 +6,7 @@ import { SFX, VOICE } from './sfx.ts';
 /**
  * The game's sound styles. Console is the game's sound (the owner, 2026-10-13: "console will be the main soundtrack");
  * `draft` is the game's first sound, played as notes, which stands in while a sound renders or if it cannot. The other
- * sketched styles (arcade, fm, synth, polished, comic) were retired the same day and are kept in archive/sound_styles/.
+ * sketched styles (arcade, fm, synth, polished, comic) were retired the same day.
  */
 export interface SoundStyle {
   /** What the style is, for the comparison page. */

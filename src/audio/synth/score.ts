@@ -8,7 +8,7 @@ import { INTROS, introTrack } from '../intros.ts';
 
 /**
  * The draft's tunes arranged in the Console style, the game's soundtrack (2026-10-02; the other sketched styles were
- * retired on 2026-10-13 and are kept in archive/sound_styles/). An arrangement keeps the draft's melody, bass line and
+ * retired on 2026-10-13). An arrangement keeps the draft's melody, bass line and
  * drum pattern, its tempo, and its timing (a melody that drifts against its bass, as town's, battle's and the boss's
  * do, still drifts), and builds round them in four parts over one loop: the tune as it is; then harmony; then a
  * counter-voice; then a lighter part before the loop comes round. The harmony is made only of notes already sounding
